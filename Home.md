@@ -23,7 +23,12 @@ One idea for organization of wiki:
 
 3. Listening network administration
 
-* How to add a node (live, OrcaHello, WP, S3)
+* How to add a node
+  * Add intro.html file to S3/orcasite bucket
+  * [Add feed to live. or beta.orcasound.net](https://github.com/orcasound/orcasite/wiki/Administration-guide#how-to-add-a-node-in-a-live-network)
+  * Add node and associated assets to Orcasound site(s), e.g. Portfolio/Project on Wordpress or new project page within [orcahome](https://github.com/orcasound/orcahome)
+  * Add node to ML pipeline, e.g. OrcaHello
+  
 * How to put node in maintenance mode?
 * How to remove a node?
 
