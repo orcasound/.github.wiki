@@ -13,6 +13,14 @@ One idea for organization of wiki:
 
 2. Orcasound open source community
 
+* recruitment channels
+    * in-person hackathons (Seattle)
+    * DemocracyLab (Global)
+    * Microsoft hackathons (+1 from Amazon in Dec 2020)
+    * Google of Code (volunteerism during application process Jan-Apr, coding paid via Google stipend Jun-Aug)
+    * Github.com
+    * Other boot camps (Career Foundry)
+    * Word of mouth and personal references
 * code of conduct
 * contributing guidance (philosophy, best practices, pointers to repos)
 * governance 
