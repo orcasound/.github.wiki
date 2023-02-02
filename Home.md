@@ -6,7 +6,7 @@ One idea for organization of wiki:
 
 * Physical hydrophone network deployments and maintenance
 * Open hydrophone hardware
-* UX Research and Design Team Resources
+* [UX Research and Design Team Resources](https://github.com/UXBrendan/.ux/wiki/The-Orcasound-UX-Wiki-Home)
 * Open source development
 * DevOps
 * Project management
