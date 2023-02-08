@@ -2,7 +2,7 @@ Welcome to the top-level wiki for Orcasound!
 
 _Add a photo and/or graphics to this home page?_
 
-1. Orcasound overview
+# 1. Orcasound overview
 
 Orcasound is a hydrophone network in the critical habitat of the endangered Southern Resident killer whales.
 
@@ -12,7 +12,7 @@ Orcasound is powered by volunteerism. Some folks are divers, captains, or genera
 
 Orcasound is a do-ocracy: if you can build it with open source tools and/or cheaper hardware -- and your innovative solution works for science and sustainability --  the tools don't matter so much to us.
 
-2. Orcasound onboarding
+# 2. Orcasound onboarding
 
 Add intro here that is beyond what is listed in README.md?
 
@@ -33,17 +33,11 @@ Ideally we want to quickly route incoming volunteers through info here that ever
 How is this distinct from DevOps and/or governance section?
 Maybe it's more of a practical guide or FAQ?
 
-* How to add a node
-  * Add intro.html file to S3/orcasite bucket
-  * [Add feed to live. or beta.orcasound.net](https://github.com/orcasound/orcasite/wiki/Administration-guide#how-to-add-a-node-in-a-live-network)
-  * Add node and associated assets to Orcasound site(s), e.g. Portfolio/Project on Wordpress or new project page within [orcahome](https://github.com/orcasound/orcahome)
-  * Add node to ML pipeline, e.g. OrcaHello (new instance, modify OrcaHello Moderator UI's location filter dropdown?)
-  * Add display of new node in Google Analytics viz, e.g. [Orcasound user data dashboard](https://www.orcasound.net/orcasound-user-data-dashboard/)
-  
+* How to add a node  
 * How to put node in maintenance mode?
 * How to remove a node?
 
-4. Orcasound listening handbook
+# 4. Orcasound listening handbook
 
 Maybe this is more of a catch-all troubleshooting guide or FAQ aimed at concerned community scientists persona? Or a general FAQ broken down by persona?
 
