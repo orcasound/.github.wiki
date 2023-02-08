@@ -37,7 +37,7 @@ Maybe it's more of a practical guide or FAQ?
 * How to put node in maintenance mode?
 * How to remove a node?
 
-# 4. Orcasound listening handbook
+# 4. Orcasound listening guide
 
 Maybe this is more of a catch-all troubleshooting guide or FAQ aimed at concerned community scientists persona? Or a general FAQ broken down by persona?
 
