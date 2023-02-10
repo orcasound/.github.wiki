@@ -10,7 +10,7 @@ Orcasound is an open source community building free hardware and software soluti
 
 Orcasound is powered by volunteerism. Some folks are divers, captains, or general volunteers who help their favorite NGO deploy and maintain a new hydrophone. Some are software designers and developers who contribute via hackathons, summer internships, or asynchronous teams. Others are retirees or working professionals who bring expertise in project management, data science, artificial intelligence, or bioacoustics to the table and build innovative new solutions for science and saving soniferous species.
 
-Orcasound is a do-ocracy: if you can build it with open source tools and/or cheaper hardware -- and your innovative solution works for science and sustainability --  the tools don't matter so much to us.
+Orcasound is a do-ocracy: if you can build it with open source tools and/or cheap hardware -- and your innovative solution works for science and sustainability --  how you do it (or hack it together) doesn't matter so much to us.
 
 # 2. Orcasound onboarding
 
@@ -37,7 +37,7 @@ Maybe it's more of a practical guide or FAQ?
 * How to put node in maintenance mode?
 * How to remove a node?
 
-# 4. Orcasound listening guide
+# 4. Orcasound listening & science guide
 
 Maybe this is more of a catch-all troubleshooting guide or FAQ aimed at concerned community scientists persona? Or a general FAQ broken down by persona?
 
@@ -48,3 +48,31 @@ Concerned community scientist FAQ:
 Professional conservation scientist FAQ:
 
 * Moderation guide (for human or machine detections)
+
+
+# 5. How to build your own hydrophone network
+
+***A guide for replicating Orcasound for another region or species***
+
+* Network organization & site selection
+* Hydrophone hardware (acquisition and deployment)
+  * How science, management, or education goals can constrain hardware & software options and limit startup costs
+  * Matrix of costs for hydrophones and other hardware
+  * Orcasound's latest low-cost solution
+  * Hydrophone system deployment strategies
+* Open source software 
+  * [Orcanode](https://github.com/orcasound/orcanode) - audio data streaming code
+  * [Orcasite](https://github.com/orcasound/orcasite) - live-listening app for crowdsourced event detection and conservation action
+  * [OrcaHello](https://ai4orcas.net/portfolio/orcahello) - real time inference system for killer whale detection
+  * Audio data annotation tools
+    * [Pod.Cast](https://ai4orcas.net/portfolio/pod-cast)
+    * [OrcaAL](https://ai4orcas.net/portfolio/orca-al)
+    * HALLO annotation tool
+    * [WhaleDr/Megaptera](https://trello.com/c/dNJMDNZp/78-whaledr-ballena-firebase-vue-js-apache20)
+  * Bioacoustic analysis & data visualization software
+    * Audacity
+* [Bioacoustic inspiration](https://trello.com/b/vrDhZeGc/orcasound-bioacoustic-analysis-approaches) (an open Trello board) 
+
+
+
+
