@@ -71,6 +71,8 @@ Professional conservation scientist FAQ:
     * [WhaleDr/Megaptera](https://trello.com/c/dNJMDNZp/78-whaledr-ballena-firebase-vue-js-apache20)
   * Bioacoustic analysis & data visualization software
     * Audacity
+    * [Ketos](https://meridian.cs.dal.ca/2015/04/12/ketos/) -- analyze with neural networks
+    * [Koe](https://trello.com/c/Mz2wOJhR/104-koe-open-source-free-gpl3) -- segment and cluster
 * [Bioacoustic inspiration](https://trello.com/b/vrDhZeGc/orcasound-bioacoustic-analysis-approaches) (an open Trello board) 
 
 
