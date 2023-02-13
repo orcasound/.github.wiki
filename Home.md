@@ -48,6 +48,8 @@ Concerned community scientist FAQ:
 Professional conservation scientist FAQ:
 
 * Moderation guide (for human or machine detections)
+  * [Automated detection moderation](https://github.com/orcasound/aifororcas-livesystem/wiki/Moderation) (OrcaHello)
+  * Human detection moderation (document once live.orcasound.net admin UI is made public?)
 
 
 # 5. How to build your own hydrophone network
