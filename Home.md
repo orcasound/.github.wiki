@@ -14,6 +14,8 @@ Orcasound is powered by volunteerism. Some folks are divers, captains, or genera
 
 Orcasound is a do-ocracy: if you can build it with open source tools and/or cheap hardware -- and your innovative solution works for science and sustainability --  how you do it (or hack it together) doesn't matter so much to us.
 
+[Learn more about our community](https://github.com/orcasound/.github/wiki/1.-Orcasound-overview) (code of conduct, organization, governance, resources, funding, acknowledgments, recruiting, Hall of Fame)
+
 # 2. Orcasound onboarding
 
 Add intro here that is beyond what is listed in README.md?
