@@ -24,11 +24,11 @@ Ideally we want to quickly route incoming volunteers through info here that ever
 
 **How do you want to contribute?**
 
-2.a I want to join the UX Research and Design Team
-2.b I want to join the Dev & DevOps Team
-2.c I want to join Project Management Team
-2.c I want to help pioneer open hydrophones and marine bioacoustic hardware
-2.b I want to help maintain and expand the hydrophone network (deployments and maintenance)
+- 2.a I want to join the UX Research and Design Team
+- 2.b I want to join the Dev & DevOps Team
+- 2.c I want to join Project Management Team
+- 2.c I want to help pioneer open hydrophones and marine bioacoustic hardware
+- 2.b I want to help maintain and expand the hydrophone network (deployments and maintenance)
 
 * [UX Research and Design Team Resources](https://github.com/UXBrendan/.ux/wiki/The-Orcasound-UX-Wiki-Home)
 
