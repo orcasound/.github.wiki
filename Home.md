@@ -6,13 +6,13 @@ _Add a photo and/or graphics to this home page?_
 
 # 1. Orcasound overview
 
-Orcasound is a hydrophone network in the critical habitat of the endangered Southern Resident killer whales.
+**Orcasound is a hydrophone network** in the critical habitat of the endangered Southern Resident killer whales.
 
-Orcasound is an open source community building free hardware and software solutions for bioacoustics and marine conservation.
+**Orcasound is an open source community** building free hardware and software solutions for bioacoustics and marine conservation.
 
-Orcasound is powered by volunteerism. Some folks are divers, captains, or general volunteers who help their favorite NGO deploy and maintain a new hydrophone. Some are software designers and developers who contribute via hackathons, summer internships, or asynchronous teams. Others are retirees or working professionals who bring expertise in project management, data science, artificial intelligence, or bioacoustics to the table and build innovative new solutions for science and saving soniferous species.
+**Orcasound is powered by volunteerism.** Some folks are divers, captains, or general volunteers who help their favorite NGO deploy and maintain a new hydrophone. Some are software designers and developers who contribute via hackathons, summer internships, or asynchronous teams. Others are retirees or working professionals who bring expertise in project management, data science, artificial intelligence, or bioacoustics to the table and build innovative new solutions for science and saving soniferous species.
 
-Orcasound is a do-ocracy: if you can build it with open source tools and/or cheap hardware -- and your innovative solution works for science and sustainability --  how you do it (or hack it together) doesn't matter so much to us.
+**Orcasound is a do-ocracy.** If you can build it with open source tools and/or cheap hardware -- and your innovative solution works for science and sustainability --  how you do it (or hack it together) doesn't matter so much to us.
 
 [Learn more about our community](https://github.com/orcasound/.github/wiki/1.-Community-overview) (code of conduct, organization, governance, resources, funding, acknowledgments, recruiting, Hall of Fame)
 
