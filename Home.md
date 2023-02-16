@@ -1,5 +1,7 @@
 Welcome to the top-level wiki for Orcasound!
 
+**Hot links:** [2023 priority projects](https://github.com/orcasound/.github/projects?query=is%3Aopen) | [community discussions](https://github.com/orgs/orcasound/discussions)
+
 _Add a photo and/or graphics to this home page?_
 
 # 1. Orcasound overview
