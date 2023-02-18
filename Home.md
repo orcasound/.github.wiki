@@ -63,8 +63,7 @@ Professional conservation scientist FAQ:
 * Network organization & site selection
 * Hydrophone hardware (acquisition and deployment)
   * How science, management, or education goals can constrain hardware & software options and limit startup costs
-  * Matrix of costs for hydrophones and other hardware
-  * Orcasound's latest low-cost solution
+  * [Orcanode wiki](https://github.com/orcasound/orcanode/wiki)
   * Hydrophone system deployment strategies
 * Open source software 
   * [Orcanode](https://github.com/orcasound/orcanode) - audio data streaming code
