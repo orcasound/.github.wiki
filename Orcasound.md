@@ -4,7 +4,7 @@ Welcome to the top-level wiki for Orcasound!
 
 _Add a photo and/or graphics to this home page?_
 
-# 1. Orcasound overview
+# 1. Overview: What is Orcasound?
 
 **Orcasound is a hydrophone network** in the critical habitat of the endangered Southern Resident killer whales.
 
@@ -16,7 +16,7 @@ _Add a photo and/or graphics to this home page?_
 
 [Learn more about our community](https://github.com/orcasound/.github/wiki/1.-Community-overview) (code of conduct, organization, governance, resources, funding, acknowledgments, recruiting, Hall of Fame)
 
-# 2. Orcasound onboarding
+# 2. Onboarding: How can I help?
 
 Add intro here that is beyond what is listed in README.md?
 
@@ -32,7 +32,7 @@ Ideally we want to quickly route incoming volunteers through info here that ever
 
 * [UX Research and Design Team Resources](https://github.com/UXBrendan/.ux/wiki/The-Orcasound-UX-Wiki-Home)
 
-# 3. Orcasound administration handbook
+# 3. Administrative handbook
 
 How is this distinct from DevOps and/or governance section?
 Maybe it's more of a practical guide or FAQ?
@@ -41,7 +41,7 @@ Maybe it's more of a practical guide or FAQ?
 * How to put node in maintenance mode?
 * How to remove a node?
 
-# 4. Orcasound listening & science guide
+# 4. Listening & science guides
 
 Maybe this is more of a catch-all troubleshooting guide or FAQ aimed at concerned community scientists persona? Or a general FAQ broken down by persona?
 
