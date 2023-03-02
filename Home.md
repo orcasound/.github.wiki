@@ -38,7 +38,7 @@ Ideally we want to quickly route incoming volunteers through info here that ever
 
 A practical technical guide to monitoring & maintaining currently-deployed Orcasound software. 
 
-## The live-listening web app
+## 3.1 The live-listening web app
 
 ### Orcanode
 
@@ -53,7 +53,7 @@ A practical technical guide to monitoring & maintaining currently-deployed Orcas
 
 ## 
 
-## Annotation projects
+## 3.2 Annotation projects
 
 * OrcaAL
 * Pod.Cast
