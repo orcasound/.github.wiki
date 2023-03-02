@@ -36,12 +36,32 @@ Ideally we want to quickly route incoming volunteers through info here that ever
 
 # 3. Administrative handbook
 
-How is this distinct from DevOps and/or governance section?
-Maybe it's more of a practical guide or FAQ?
+A practical technical guide to monitoring & maintaining currently-deployed Orcasound software. 
 
+## The live-listening web app
+
+### Orcanode
+
+* How to add a node  
+* How to put node in streaming vs research mode?
+* How to remove a node?
+
+### Orcasite
 * How to add a node  
 * How to put node in maintenance mode?
 * How to remove a node?
+
+## 
+
+## Annotation projects
+
+* OrcaAL
+* Pod.Cast
+
+## Analytics
+
+* Orcasound's Google Analytics account
+* [UX dashboard](https://www.orcasound.net/orcasound-user-data-dashboard/)
 
 # 4. Listening & science guides
 
