@@ -1,5 +1,5 @@
-# 1. [Network & community](https://github.com/orcasound/.github/wiki/1.-Community-overview)
-# 2. [Onboarding](https://github.com/orcasound/.github/wiki/2.0-Orcasound-UX-Team)
-# 3. [Admin handbook](https://github.com/orcasound/.github/wiki#3-administrative-handbook)
-# 4. Listening guide
-# 5. Build your own
+# 1. [Network & community](https://github.com/orcasound/.github/wiki#1-overview-network--community)
+# 2. [Onboarding for all](https://github.com/orcasound/.github/wiki#2-onboarding-how-can-i-help)
+# 3. [Administrative handbook](https://github.com/orcasound/.github/wiki#3-administrative-handbook)
+# 4. [Listener & scientist guides](https://github.com/orcasound/.github/wiki#4-listening--science-guides)
+# 5. [HowTo DIY](https://github.com/orcasound/.github/wiki#5-how-to-build-your-own-hydrophone-network)
