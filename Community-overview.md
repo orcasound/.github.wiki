@@ -1,10 +1,17 @@
-# Code of conduct
-Or just "Community guidelines" or standards?
+# Community standards
+
+* Land acknowledgments?
+* General code of conduct
 
 # Governance 
 
+* Cooperative effort & organization
+  * Physical network of ~20 NGO members
+    * cooperating through the [Orcasound Memorandum of Agreement](https://docs.google.com/document/d/1OdKOICgPNHy7CkaHjzWMztH_zNir4UlbZbOdKtyRwI0/edit#heading=h.3w043898gdia)
+    * resilience through independent NGO hosting and funding of nodes
+  * Open source hardware and software community with ~100s of members
+  * Concerned Community and Professional Conservation Scientists ~1000s of subscribers, moderators, and other roles
 * Do-ocracy for volunteers!
-  * Resilience through independent NGO hosting of nodes
   * Contributing guidance for software design and development
     * user-centered design & development philosophy
     * best practices (to which we aspire across the organization)
