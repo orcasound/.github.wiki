@@ -32,7 +32,7 @@ Ideally we want to quickly route incoming volunteers through info here that ever
 - 2.c I want to help pioneer open hydrophones and marine bioacoustic hardware
 - 2.b I want to help maintain and expand the hydrophone network (deployments and maintenance)
 
-* [UX Research and Design Team Resources](https://github.com/orcasound/.github/wiki/2.-Orcasound-UX-Team)
+* UX Research and Design Team Resources
 
 # 3. Administrative handbook
 
