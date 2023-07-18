@@ -34,13 +34,15 @@ Ideally we want to quickly route incoming volunteers through info here that ever
 
 * UX Research and Design Team Resources
 
-# 3. Administrative handbook
+# 3. Administrative guides
 
-A practical technical guide to monitoring & maintaining currently-deployed Orcasound software. 
+Practical technical guidance for monitoring & maintaining currently-deployed Orcasound software, deployments, and analytics. 
 
-The core Orcasound software is a suite of tools that make it easy to listen to live audio streams within any web browser. Because the audio data can be mapped to a date-time, the player in the web app knows the real time of the audio a listener is hearing, so community scientists can use the web app to help to annotate the live audio data.
+If you're an Orcasound administrator, or would like to be one, the following sections will lead you to critical how-to information across the Orcasound ecosystem.
 
 ## 3.1 The live-listening web app
+
+The core Orcasound software is a suite of tools that make it easy to listen to live audio streams within any web browser. Because the audio data can be mapped to a date-time, the player in the web app knows the real time of the audio a listener is hearing, so community scientists can use the web app to help to annotate the live audio data.
 
 ### Orcanode
 
@@ -83,7 +85,7 @@ The [aifororcas-livesystem wiki](https://github.com/orcasound/aifororcas-livesys
 * [Pod.Cast](https://ai4orcas.net/portfolio/pod-cast-annotation-system/)
   * Need to add direct link to administrative documentation...
 
-## Analytics
+## 3.4 Analytics
 
 * Orcasound's Google Analytics account
 * [UX dashboard](https://www.orcasound.net/orcasound-user-data-dashboard/)
