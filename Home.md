@@ -38,30 +38,56 @@ Ideally we want to quickly route incoming volunteers through info here that ever
 
 A practical technical guide to monitoring & maintaining currently-deployed Orcasound software. 
 
+The core Orcasound software is a suite of tools that make it easy to listen to live audio streams within any web browser. Because the audio data can be mapped to a date-time, the player in the web app knows the real time of the audio a listener is hearing, so community scientists can use the web app to help to annotate the live audio data.
+
 ## 3.1 The live-listening web app
 
 ### Orcanode
 
-* How to add a node  
-* How to put node in streaming vs research mode?
+The Orcanode software generates the live audio stream from a low-cost single-board computer. We are agnostic to the hardware selected, but have mostly tested and deployed on Raspberry Pis (model 3b or 4). The Dockerized code is written in shell script or Python.
+
+The Orcanode wiki covers:
+
+* How to add a node to the network
+* How to put a node in streaming vs research mode?
 * How to remove a node?
 
 ### Orcasite
-* How to add a node  
-* How to put node in maintenance mode?
-* How to remove a node?
 
-## 
+The Orcasite software is currently deployed via Heroku and pulls audio and other data from Amazon S3 buckets. 
 
-## 3.2 Annotation projects
+The Orcasite wiki covers:
 
-* OrcaAL
-* Pod.Cast
+* How to add a node to the web app
+* How to test a node in dev or beta subdomains of orcasound.net
+* How to add or remove a node from the production subdomain -- live.orcasound.net
+
+## 3.2 Humans-in-the-loop real time inference system
+
+A long-term goal of the Orcasound web app is to facilitate signal detection in live audio data by an optimal combination of human listeners and Artificial Intelligence agents. To that end we have built a machine learning pipeline that iteratively harvests live audio data that humans find interesting (indicated with a button in v2) and/or that initial models think contain orca sounds. To speed the iterative process, we have also developed annotation tools to more efficiently label our highest-value archived data (see [Annotation projects below](https://github.com/orcasound/.github/wiki#32-annotation-projects)). 
+
+With increasing amounts of labeled data in hand, we have developed and are refining a real time inference system that utilizes a binary classifier to predict if a detected signal is a call of the endangered Southern Resident killer whales (SRKWs), or not. Dubbed "OrcaHello" by the Microsoft hacakthon volunteers who built it, the system is deployed via Azure services working from the raw audio data S3 buckets.
+
+The OrcaHello software is maintained in the [aifororcas-livesystem repo](https://github.com/orcasound/aifororcas-livesystem).
+
+The [aifororcas-livesystem wiki](https://github.com/orcasound/aifororcas-livesystem/wiki/Administration) has a (OrcaHello Administration )[https://github.com/orcasound/aifororcas-livesystem/wiki/Administration] page that covers:
+
+* How to add a node to the real time inference stream
+* How to add or remove OrcaHello moderators (who validate raw detection candidates)
+* How to add or remove OrcaHello subscribers (who receive notifications of confirmed true positives)
+
+## 3.3 Annotation projects
+
+* Orca Active Learning GSoC project -- [OrcaAL](https://ai4orcas.net/portfolio/orca-al/)
+  * Need to add direct link to administrative documentation...
+* [Pod.Cast](https://ai4orcas.net/portfolio/pod-cast-annotation-system/)
+  * Need to add direct link to administrative documentation...
 
 ## Analytics
 
 * Orcasound's Google Analytics account
 * [UX dashboard](https://www.orcasound.net/orcasound-user-data-dashboard/)
+  * Need to write administration documentation, esp after GA4 upgrades...
 
 # 4. Listening & science guides
 
@@ -101,7 +127,3 @@ Professional conservation scientist FAQ:
     * [Ketos](https://meridian.cs.dal.ca/2015/04/12/ketos/) -- analyze with neural networks
     * [Koe](https://trello.com/c/Mz2wOJhR/104-koe-open-source-free-gpl3) -- segment and cluster
 * [Bioacoustic inspiration](https://trello.com/b/vrDhZeGc/orcasound-bioacoustic-analysis-approaches) (an open Trello board) 
-
-
-
-
