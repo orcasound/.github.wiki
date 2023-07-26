@@ -2,4 +2,4 @@
 # 2. [Onboarding for all](https://github.com/orcasound/.github/wiki#2-onboarding-how-can-i-help)
 # 3. [Administration guides](https://github.com/orcasound/.github/wiki#3-administrative-guides)
 # 4. [Listener & scientist guides](https://github.com/orcasound/.github/wiki#4-listening--science-guides)
-# 5. [HowTo DIY](https://github.com/orcasound/.github/wiki#5-how-to-build-your-own-hydrophone-network)
+# 5. [Build your own network](https://github.com/orcasound/.github/wiki#5-how-to-build-your-own-hydrophone-network)
