@@ -51,7 +51,7 @@ The Orcanode software generates the live audio stream from a low-cost single-boa
 The Orcanode wiki covers:
 
 * How to add a node to the network
-* How to put a node in streaming vs research mode?
+* [How to adjust node behavior](https://github.com/orcasound/orcanode/wiki/Administration-of-network-nodes#adjust-settings-on-a-remote-node) (streaming vs research mode; sampling settings)
 * How to remove a node?
 
 ### Orcasite
