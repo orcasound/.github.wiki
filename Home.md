@@ -48,7 +48,7 @@ The core Orcasound software is a suite of tools that make it easy to listen to l
 
 The Orcanode software generates the live audio stream from a low-cost single-board computer. We are agnostic to the hardware selected, but have mostly tested and deployed on Raspberry Pis (model 3b or 4). The Dockerized code is written in shell script or Python.
 
-The Orcanode wiki covers:
+The [Orcanode wiki](https://github.com/orcasound/orcanode/wiki) covers:
 
 * How to add a node to the network
 * [How to adjust node behavior](https://github.com/orcasound/orcanode/wiki/Administration-of-network-nodes#adjust-settings-on-a-remote-node) (streaming vs research mode; sampling settings)
@@ -56,12 +56,12 @@ The Orcanode wiki covers:
 
 ### Orcasite
 
-The Orcasite software is currently deployed via Heroku and pulls audio and other data from Amazon S3 buckets. 
+The Orcasite software is a browser-based web app that is deployed via Heroku and pulls audio data from Amazon S3 buckets. 
 
-The Orcasite wiki covers:
+The [Orcasite wiki's administrative section](https://github.com/orcasound/orcasite/wiki/Administration-guide) covers:
 
 * How to add a node to the web app
-* How to test a node in dev or beta subdomains of orcasound.net
+* How to test a node in _dev_ or _beta_ subdomains of orcasound.net
 * How to add or remove a node from the production subdomain -- live.orcasound.net
 
 ## 3.2 Humans-in-the-loop real time inference system
