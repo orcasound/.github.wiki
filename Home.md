@@ -1,5 +1,7 @@
 Welcome to the top-level wiki for Orcasound!
 
+_This page should eventually be a brief "table of contents" with links to more-detailed guides. Maybe each section should basically be a succinct summary paragraph and a single image -- both indicating what you'll learn about in the associated guide?_
+
 **Hot links:** [2023 priority projects](https://github.com/orcasound/.github/projects?query=is%3Aopen) | [community discussions](https://github.com/orgs/orcasound/discussions)
 
 _Add a photo and/or graphics to this home page?_
@@ -110,6 +112,12 @@ Professional conservation scientist FAQ:
 
 ***A guide for replicating Orcasound for another region or species***
 
+So you, too, would like to study and help save a species that makes captivating sounds underwater? Luckily, Orcasound was built from the ground up with your goal in mind. We aspire to provide free access to our hardware and software innovations, and we try hard to document our organization, methods, and materials so you can follow our lead -- or build upon our foundation so we can follow your lead! 
+
+This guide will give you some ideas for how to organize a new hydrophone network along with tips on optimal site selection strategies. The scientific questions you seek to answer, management goals, or educational/outreach dreams often can help guide what hardware & software options you choose, and limit startup costs. Once you have a plan, we offer details about where to get tried-and-tested hardware and how to "clone" or "fork" our software repositories and then deploy the code. Mostly our code provides ways of streaming audio data from the ocean through the cloud to your network of listeners (humans and/or machines), but we are also catalyzing new ways to create and share data products, and provide bioacoustic and noise analyses.
+
+
+Outline (for linked page):
 * Network organization & site selection
 * Hydrophone hardware (acquisition and deployment)
   * How science, management, or education goals can constrain hardware & software options and limit startup costs
