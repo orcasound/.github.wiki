@@ -28,13 +28,34 @@
 * link to #community-resources channel in Slack?
 * link to quarterly expense tracking Gdoc (or shift to updates via a new wiki page?)
 
-# acknowledgements
+# Acknowledgements
 
-  * [Hacker hall of fame](https://www.orcasound.net/hacker-hall-of-fame/)
-  * [Organizational members](https://www.orcasound.net/join/)
-  * Credits and sponsorships (past and present?)
+* [Hacker hall of fame](https://www.orcasound.net/hacker-hall-of-fame/)
+* [Organizational members](https://www.orcasound.net/join/)
+* Credits and sponsorships (past and present?)
 
-# recruitment channels
+# Communication and records
+
+* Roadmap(s)
+  * Trello board
+  * Google drawing schematics
+  * Paul's digital architecture charts
+  * Old paper charts
+* Github tools
+  * Org README
+  * Wikis
+  * Discussions
+  * Issues and PRs
+* Slack
+* Meetings
+  * Weekly general standups
+    * [Current Google doc with shared notes](https://docs.google.com/document/d/1ZuoYJQcXu4ufydTVuhNy6izy-lDc28LuwBN5QGaXl1E/edit#heading=h.4jn07ct9jhjv)
+    * [2023 archive of shared notes](https://docs.google.com/document/d/1ibyP-lshmA7Q1_hCN7L5eiq-Fpsq1oLTQ0NnjVnnCG8/edit?usp=sharing)
+    * [2022 archive of shared notes](https://docs.google.com/document/d/1KHpi83KBLMj1xup_hg02YIwAQ2OfZhhGKB1vElrpZIg/edit#heading=h.4jn07ct9jhjv)
+    * [2021 archive of shared notes](https://docs.google.com/document/d/14_hw4FeMKT2fAles44KJlo5XZE3HKukr-lrVtQ8JZQg/edit#heading=h.4jn07ct9jhjv) (started May, 2021)
+
+
+# Recruitment channels
     * in-person hackathons (Seattle)
     * DemocracyLab (Global)
     * Microsoft hackathons (+1 from Amazon in Dec 2020)
