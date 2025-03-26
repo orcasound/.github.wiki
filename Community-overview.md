@@ -50,6 +50,7 @@
 * Meetings
   * Weekly general standups
     * [Current Google doc with shared notes](https://docs.google.com/document/d/1ZuoYJQcXu4ufydTVuhNy6izy-lDc28LuwBN5QGaXl1E/edit#heading=h.4jn07ct9jhjv)
+    * [2024 archive of shared notes](https://docs.google.com/document/d/18Et7u0Kc6mLhG1JWrM2RFPGWqkLA_3w1Cz1F5k21OIU/edit?usp=sharing)
     * [2023 archive of shared notes](https://docs.google.com/document/d/1ibyP-lshmA7Q1_hCN7L5eiq-Fpsq1oLTQ0NnjVnnCG8/edit?usp=sharing)
     * [2022 archive of shared notes](https://docs.google.com/document/d/1KHpi83KBLMj1xup_hg02YIwAQ2OfZhhGKB1vElrpZIg/edit#heading=h.4jn07ct9jhjv)
     * [2021 archive of shared notes](https://docs.google.com/document/d/14_hw4FeMKT2fAles44KJlo5XZE3HKukr-lrVtQ8JZQg/edit#heading=h.4jn07ct9jhjv) (started May, 2021)
