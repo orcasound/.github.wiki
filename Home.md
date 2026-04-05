@@ -93,6 +93,30 @@ The [aifororcas-livesystem wiki](https://github.com/orcasound/aifororcas-livesys
 * [UX dashboard](https://www.orcasound.net/orcasound-user-data-dashboard/)
   * Need to write administration documentation, esp after GA4 upgrades...
 
+## 3.5 Azure Cost Analysis
+
+Multiple Orcasound projects run on Azure and generate costs for Orcasound.  A cost analysis can be obtained by those with permission, as follows:
+
+1. Go to [portal.azure.com](https://portal.azure.com)
+2. Under "Azure services", select "Subscriptions"
+3. Click on the "Microsoft Azure Sponsorship 2" subscription
+4. Click "Cost analysis" on the left bar (under "Cost Management")
+5. Change View to "Cost by resource"
+6. Change date filter to "Last 30 days"
+7. Click "Download", and open the resulting .xls or .csv file
+8. Sort by "Cost USD", largest to smallest
+
+You can also see the history of per-month costs as follows:
+
+1. Go to [portal.azure.com](https://portal.azure.com)
+2. Under "Azure services", select "Subscriptions"
+3. Click on the "Microsoft Azure Sponsorship 2" subscription
+4. Click "Cost analysis" on the left bar (under "Cost Management")
+5. Change View to "Monthly Costs View"
+6. Set "Date Range" to "Last 12 months"
+7. Set "Group by" to "Service name"
+7. Set "Granularity" to "Monthly"
+
 # 4. Listening & science guides
 
 Maybe this is more of a catch-all troubleshooting guide or FAQ aimed at concerned community scientists persona? Or a general FAQ broken down by persona?
