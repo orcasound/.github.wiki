@@ -74,7 +74,7 @@ With increasing amounts of labeled data in hand, we have developed and are refin
 
 The OrcaHello software is maintained in the [aifororcas-livesystem repo](https://github.com/orcasound/aifororcas-livesystem).
 
-The [aifororcas-livesystem wiki](https://github.com/orcasound/aifororcas-livesystem/wiki/Administration) has a (OrcaHello Administration page)[https://github.com/orcasound/aifororcas-livesystem/wiki/Administration] that covers:
+The [aifororcas-livesystem wiki](https://github.com/orcasound/aifororcas-livesystem/wiki/Administration) has a [OrcaHello Administration page](https://github.com/orcasound/aifororcas-livesystem/wiki/Administration) that covers:
 
 * How to add a node to the real time inference stream
 * How to add or remove OrcaHello moderators (who validate raw detection candidates)
