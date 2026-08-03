@@ -9,11 +9,11 @@ Here you can learn about Orcasound and how to listen for whales. Everyone should
 
 **What is Orcasound?**
 
-<img width="300" align="right" alt="Screenshot 2026-08-03 at 3 04 38 PM" src="https://github.com/user-attachments/assets/7c268982-95f2-46ee-b8ea-7791afee7bb1" />
-
 **Orcasound is a hydrophone network** in the critical habitat of the endangered Southern Resident killer whales. We began near Seattle (WA, USA), but our goal is to monitor their entire range -- from British Columbia to northern California -- for their calls, whistles, and clicks, as well as noise pollution that could harm them.
 
 **Orcasound is an open source community** building free hardware and software solutions for bioacoustics and marine conservation. We use low-cost underwater microphone systems to listen for whales continuously through an app for community scientists which is assisted by artificial intelligence.
+
+<img width="300" align="left" alt="Screenshot 2026-08-03 at 3 04 38 PM" src="https://github.com/user-attachments/assets/7c268982-95f2-46ee-b8ea-7791afee7bb1" />
 
 **Orcasound is powered by volunteerism.** Some folks are divers, captains, or general volunteers who help their favorite NGO deploy and maintain a new hydrophone. Some are software designers and developers who contribute via hackathons, summer internships, or asynchronous teams. Others are retirees or working professionals who bring expertise in project management, data science, artificial intelligence, or bioacoustics to the table and build innovative new solutions for science and saving soniferous species.
 
@@ -36,10 +36,11 @@ In your introduction, let us know (1) where you're based, (2) how you found us, 
 - **AI developer**
 - **Developer** (Dev & DevOps Team: help build our open source software, managed via Github)
 - **User researcher** (User Experience Research and Design Team: helps design our open source software & study the experience of our users)
-- Project manager (help manage the community)
-- Hardware engineer (help pioneer open hydrophones and marine bioacoustic hardware)
-- Hydrophone host (help expand the network at your own seaside property or through a new organization that wants to join the network)
-- "A-team" member (A is for Acoustics! help maintain and expand the physical hydrophone network on the ground and underwater)
+- **Project manager** (help manage the open source software community)
+- **Hardware engineer** (help pioneer open hydrophones and marine bioacoustic hardware)
+- **Hydrophone host** (help expand the network at your own seaside property or through a new organization that wants to join the network)
+- **"A-team" member** (A is for Acoustics! help maintain and expand the physical hydrophone network on the ground and underwater)
+- **Network administrator** (help keep the deployed software running -- at the nodes, in the cloud, and through the apps)
 
 Of course, if none of these seem like a good fit, you're also welcome to suggest a new role that you'd like to pioneer!
 
