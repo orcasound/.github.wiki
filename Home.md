@@ -25,17 +25,17 @@ Here you can learn about Orcasound and how to listen for whales. Everyone should
 
 Now that you know a bit about Orcasound and what we expect of you as you join our community, it's time to introduce yourself so we can begin to help you make a meaningful contribution to our efforts. 
 
-We use the open source platform Zulip for community communication. Below are pointers into the Orcasound Zulip chats where you should introduce yourself. But first, consider this question:
+We use the open source platform Zulip for community communication. You are welcome to browse [Orcasound's open Zulip channels](https://orcasound.zulipchat.com). If you're intrigued with what you see, [you're invited to join Orcasound's Zulip chat](https://orcasound.zulipchat.com/join/42uml7y5yr7n7pbc7k2icbcb/) and introduce yourself in the `#Welcome` channel. But first, consider this question:
 
 **How do you want to contribute?**
 
 In your introduction, let us know (1) where you're based, (2) how you found us, and (3) which role (or roles) you'd like to play:
 
 - **Community scientist** (learn to listen for whales and take action to save them)
-- **Data scientist**
-- **AI developer**
+- **Data scientist** (help process, explore, and visualize our bioacoustic data)
+- **AI developer** (help optimize our ML pipeline and finetune our models)
 - **Developer** (Dev & DevOps Team: help build our open source software, managed via Github)
-- **User researcher** (User Experience Research and Design Team: helps design our open source software & study the experience of our users)
+- **User researcher** (User Experience Research and Design Team: help design our open source software & study the experience of our users)
 - **Project manager** (help manage the open source software community)
 - **Hardware engineer** (help pioneer open hydrophones and marine bioacoustic hardware)
 - **Hydrophone host** (help expand the network at your own seaside property or through a new organization that wants to join the network)
