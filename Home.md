@@ -1,6 +1,6 @@
 Welcome to the top-level wiki for Orcasound!
 
-<img width="300" height="631" align="right" alt="orca-ferry" src="https://github.com/user-attachments/assets/9ef0edc8-da66-4da7-9432-c3be16ff9588" />
+<img width="300" align="right" alt="orca-ferry" src="https://github.com/user-attachments/assets/9ef0edc8-da66-4da7-9432-c3be16ff9588" />
 
 Here you can learn about Orcasound and how to listen for whales. Everyone should read the overview and then proceed to the onboarding section. 
 
@@ -23,17 +23,25 @@ Here you can learn about Orcasound and how to listen for whales. Everyone should
 
 # 2. Onboarding: How can I help?
 
-Now that you know a bit about Orcasound and what we expect of you as you join our community, it's time to introduce yourself so we can begin to help you make a meaningful contribution to our efforts.
+Now that you know a bit about Orcasound and what we expect of you as you join our community, it's time to introduce yourself so we can begin to help you make a meaningful contribution to our efforts. 
+
+We use the open source platform Zulip for community communication. Below are pointers into the Orcasound Zulip chats where you should introduce yourself. But first, consider this question:
 
 **How do you want to contribute?**
 
-I want to:
+In your introduction, let us know (1) where you're based, (2) how you found us, and (3) which role (or roles) you'd like to play:
 
-- join the UX Research and Design Team
-- join the Dev & DevOps Team
-- join the Project Management Team
-- help pioneer open hydrophones and marine bioacoustic hardware
-- help maintain and expand the hydrophone network (deployments and maintenance)
+- **Community scientist** (learn to listen for whales and take action to save them)
+- **Data scientist**
+- **AI developer**
+- **Developer** (Dev & DevOps Team: help build our open source software, managed via Github)
+- **User researcher** (User Experience Research and Design Team: helps design our open source software & study the experience of our users)
+- Project manager (help manage the community)
+- Hardware engineer (help pioneer open hydrophones and marine bioacoustic hardware)
+- Hydrophone host (help expand the network at your own seaside property or through a new organization that wants to join the network)
+- "A-team" member (A is for Acoustics! help maintain and expand the physical hydrophone network on the ground and underwater)
+
+Of course, if none of these seem like a good fit, you're also welcome to suggest a new role that you'd like to pioneer!
 
 # 3. Administrative guides
 
