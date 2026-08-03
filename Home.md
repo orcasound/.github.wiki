@@ -1,18 +1,19 @@
 Welcome to the top-level wiki for Orcasound!
 
-_This page should eventually be a brief "table of contents" with links to more-detailed guides. Maybe each section should basically be a succinct summary paragraph and a single image -- both indicating what you'll learn about in the associated guide?_
+<img width="300" height="631" align="right" alt="orca-ferry" src="https://github.com/user-attachments/assets/9ef0edc8-da66-4da7-9432-c3be16ff9588" />
 
-**Hot links:** [2023 priority projects](https://github.com/orcasound/.github/projects?query=is%3Aopen) | [community discussions](https://github.com/orgs/orcasound/discussions)
+Here you can learn about Orcasound and how to listen for whales. Everyone should read the overview and then proceed to the onboarding section. 
 
-_Add a photo and/or graphics to this home page?_
 
 # 1. Overview: network + community
 
 **What is Orcasound?**
 
-**Orcasound is a hydrophone network** in the critical habitat of the endangered Southern Resident killer whales.
+<img width="300" align="right" alt="Screenshot 2026-08-03 at 3 04 38 PM" src="https://github.com/user-attachments/assets/7c268982-95f2-46ee-b8ea-7791afee7bb1" />
 
-**Orcasound is an open source community** building free hardware and software solutions for bioacoustics and marine conservation.
+**Orcasound is a hydrophone network** in the critical habitat of the endangered Southern Resident killer whales. We began near Seattle (WA, USA), but our goal is to monitor their entire range -- from British Columbia to northern California -- for their calls, whistles, and clicks, as well as noise pollution that could harm them.
+
+**Orcasound is an open source community** building free hardware and software solutions for bioacoustics and marine conservation. We use low-cost underwater microphone systems to listen for whales continuously through an app for community scientists which is assisted by artificial intelligence.
 
 **Orcasound is powered by volunteerism.** Some folks are divers, captains, or general volunteers who help their favorite NGO deploy and maintain a new hydrophone. Some are software designers and developers who contribute via hackathons, summer internships, or asynchronous teams. Others are retirees or working professionals who bring expertise in project management, data science, artificial intelligence, or bioacoustics to the table and build innovative new solutions for science and saving soniferous species.
 
@@ -22,9 +23,7 @@ _Add a photo and/or graphics to this home page?_
 
 # 2. Onboarding: How can I help?
 
-Add intro here that is beyond what is listed in README.md?
-
-Ideally we want to quickly route incoming volunteers through info here that everyone should have read to be part of a fruitful community, and then custom info to efficiently get them contributing.
+Now that you know a bit about Orcasound and what we expect of you as you join our community, it's time to introduce yourself so we can begin to help you make a meaningful contribution to our efforts.
 
 **How do you want to contribute?**
 
